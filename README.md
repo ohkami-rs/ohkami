@@ -214,9 +214,9 @@ async fn handler1(
 
 - [tokio](https://github.com/tokio-rs/tokio) _v1.\*.\*_
 - [smol](https://github.com/smol-rs/smol) _v2.\*.\*_
-- [nio](https://github.com/nurmohammed840/nio) _v0.1.3\*_
+- [nio](https://github.com/nurmohammed840/nio) _v0.1.4\*_
 - [monoio](https://github.com/bytedance/monoio) _v0.2.\*_
-- [compio](https://github.com/compio-rs/compio) _v0.17.\*_
+- [compio](https://github.com/compio-rs/compio) _v0.18.\*_
 
 ### `"rt_worker"` : Cloudflare Workers
 
@@ -252,7 +252,7 @@ for wokring examples and detailed usage of `#[worker]` (and/or `openapi`).
 
 ### `"rt_lambda"` : AWS Lambda
 
-- [lambda_runtime](https://github.com/awslabs/aws-lambda-rust-runtime) _v1.0.\*_ with `tokio`
+- [lambda_runtime](https://github.com/awslabs/aws-lambda-rust-runtime) _v1.5.\*_ with `tokio`
 
 Both `Function URLs` and `API Gateway` are supported, and WebSocket is not supported.
 
